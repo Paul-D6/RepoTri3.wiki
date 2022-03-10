@@ -14,7 +14,3 @@
 - A decidable problem is a decision problem for which an algorithm can be written to produce a correct output for all inputs
 - An undecidable problem is one for which no algorithm can be constructed that is always capable of providing a correct yes-or-no answer.
 - An undecidable problem may have some instances that have an algorithmic solution, but there is no algorithmic solution that could solve all instances of the problem
-## 5.3
-## 5.4
-## 5.5
-## 5.6
