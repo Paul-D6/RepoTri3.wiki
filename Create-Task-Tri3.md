@@ -63,7 +63,5 @@ Part D:
 Sub-Part | Question | Answer | 
 --- | -------- | --------- |
 i | Describes two calls to the procedure identified in written response3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute. | Condition 1: ```if thour >= 2 and space >= 2:``` Condition 2:```if thour == 1 and space <= 3:```|
-ii |  Describes what condition(s) is being tested by each call to the procedure | Condition #1: The value of the randomly selected task is greater than or equal to 2 AND there is enough space(hrs) to add it into the new list.
-Condition #2: The value of the randomly selected task is equal to 1 AND there is a small amount of space(hrs) to add it into the new list.|
-ii | Identifies the result of each call | Result #1: If the conditions are met, the task will be added to the the new list. More space in the list will be occupied.; 
-Result #2 If the conditions are met, the task will be added to the the new list with an extra note. A small amount of space in the list will be occupied.; |
+ii |  Describes what condition(s) is being tested by each call to the procedure | Condition #1: The value of the randomly selected task is greater than or equal to 2 AND there is enough space(hrs) to add it into the new list.;Condition #2: The value of the randomly selected task is equal to 1 AND there is a small amount of space(hrs) to add it into the new list.|
+ii | Identifies the result of each call | Result #1: If the conditions are met, the task will be added to the the new list. More space in the list will be occupied.; Result #2 If the conditions are met, the task will be added to the the new list with an extra note. A small amount of space in the list will be occupied.; |
