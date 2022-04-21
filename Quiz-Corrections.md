@@ -1,4 +1,4 @@
-# Quiz 1:
+# Quiz 1 Corrections:
 ### 45/50
 - Question 8: I thought that storing the information from a user ensured that the information is protected from misuse.
 - Question 10: I thought the system required customers to use private encryption keys.
