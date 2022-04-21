@@ -13,8 +13,7 @@ Part B:
 Sub-Part | Question | Answer | 
 --- | -------- | --------- |
 i | The first program code segment must show how data have been stored in the list. | ```tasklist = {'Laundry':2,'Clean Fridge':1,'Mow Lawn':3,'Clean dishes':1,'Paint walls':4,'Buy Groceries':3,'Sweep/Mop':4,'Dust':3,'Walk Dog':2, 'Organize Desk':1} # list of tasks```|
-ii | The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose. | ```
-createlist(choice, tasklist))
+ii | The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose. | ```createlist(choice, tasklist))
 
 createlist(num, mylist): # the function
 task, thour = random.choice(list(mylist.items()))
