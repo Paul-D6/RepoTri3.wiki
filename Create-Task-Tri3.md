@@ -1,6 +1,4 @@
-# Planning
-# Task Creator - Paul
-## Answers to Written Response
+# Create Task Written Response
 
 Part A:
 Sub-Part | Question | Answer | 
@@ -15,7 +13,7 @@ Sub-Part | Question | Answer |
 i | The first program code segment must show how data have been stored in the list. | ```tasklist = {'Laundry':2,'Clean Fridge':1,'Mow Lawn':3,'Clean dishes':1,'Paint walls':4,'Buy Groceries':3,'Sweep/Mop':4,'Dust':3,'Walk Dog':2, 'Organize Desk':1} # list of tasks```|
 ii | The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose. | ```createlist(choice, tasklist))``` ```createlist(num, mylist): # the function``` ```task, thour = random.choice(list(mylist.items()))```|
 
-### B Sub-part iii-v
+B Sub-part iii-v
 Sub-Part | Question | Answer | 
 --- | -------- | --------- |
 iii | Identifies the name of the list being used in this response | ```tasklist``` is the name of the dictionary being used |
@@ -52,7 +50,7 @@ main():
     print("Please select a number 1-8\n\n")
     main()
 ```
-### C Sub-part iii & iv
+C Sub-part iii & iv
 Sub-Part | Question | Answer | 
 --- | -------- | --------- |
 iii |  Describes in general what the identified procedure does and how it contributes to the overall functionality of the program| This procedure returns a list of tasks based off its parameter given. The function is called when the user inputs an integer in a specific range. The function will use the list and user input to return a list of tasks..|
