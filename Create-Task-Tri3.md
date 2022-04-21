@@ -1,31 +1,24 @@
 # Planning
-# WishLIST - Paul and Armaan
+# Task Creator - Paul
 ## Answers to Written Response
-### [Armaan Video](https://youtu.be/gamMwwdtFfI) - Done on the local.
 
 Part A:
 Sub-Part | Question | Answer | 
 --- | -------- | --------- |
-i | Describe the overall purpose of the program | The purpose of WishLIST is to produce a list for the user who chooses the book that they like. This list can be used as a reference to find books they like. |
+i | Describe the overall purpose of the program | The purpose of the program is to provide the user a list of tasks based on the amount of time they have. It will randomly choose these tasks and display them in list|
 ii | Describe what part of the program is being shown in the video | The video shows where the input is taken and goes into whatever route it follows. It shows the conditions that have to be met for the program to go certain routes to produce an output. It is the full WishLIST running at its finest point. |
 iii | Describes the input and output of the program demonstrated in the video | Input: shown is where the user chooses to either add the book to a list or not. After 5 books have been prompted, Output: shows the list created of the liked books the user chooses. If the user doesn't like any of the books there are more genres to choose from and the output will have nothing on the WishLIST. |
 
 Part B:
 Sub-Part | Question | Answer | 
 --- | -------- | --------- |
-i | The first program code segment must show how data have been stored in the list. | The list for Science-Fiction books ```sfbooks = ["Dune", "The Time Machine", "Brave New World", "The Fountain Trilogy", "Eyes of the Void"]```|
-ii | The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose. | Example Down Below |
-```
-            function mixQuestions(clist) {
-                while (shuffledQ.length <= 4) {
-                    const random = clist[Math.floor(Math.random() * clist.length)]
-                    if (!shuffledQ.includes(random)) {
-                        shuffledQ.push(random)
-                    }
-                }
-            }
-```
+i | The first program code segment must show how data have been stored in the list. | ```tasklist = {'Laundry':2,'Clean Fridge':1,'Mow Lawn':3,'Clean dishes':1,'Paint walls':4,'Buy Groceries':3,'Sweep/Mop':4,'Dust':3,'Walk Dog':2, 'Organize Desk':1} # list of tasks```|
+ii | The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose. | ```
+createlist(choice, tasklist))
 
+createlist(num, mylist): # the function
+task, thour = random.choice(list(mylist.items()))
+```|
 
 ### B Sub-part iii-v
 Sub-Part | Question | Answer | 
