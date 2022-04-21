@@ -48,7 +48,6 @@ main():
 ....other code....
   if 1 <= choice <= 24 :
     print("Your list: ", createlist(choice, tasklist))
-    main()
   else:
     print("Please select a number 1-8\n\n")
     main()
