@@ -3,7 +3,7 @@
 Part A:
 Sub-Part | Question | Answer | 
 --- | -------- | --------- |
-i | Describe the overall purpose of the program | The purpose of the program is to provide the user a list of tasks based on the amount of time they have. It will randomly choose these tasks and display them in list|
+i | Describe the overall purpose of the program | The purpose of the program is to provide the user a list of tasks based on the amount of time they have. It will randomly choose these tasks and display them in list. The tasks that the program chooses from can be added to, if the user desires. If the user is not satisfied with the outputted list, there is an option to shorten or lengthen the list with the same amount of hours chosen.|
 ii | Describe what part of the program is being shown in the video |  |
 iii | Describes the input and output of the program demonstrated in the video | |
 
